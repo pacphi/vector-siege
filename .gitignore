@@ -9,6 +9,7 @@ playwright-report/
 # AI tool output (Ruflo, Agentic QE, AgentDB, RuVector, Codex, Claude Code)
 # Private learned stores and one machine's launchers: never commit them. AGENTS.md and CLAUDE.md stay tracked.
 # Ruflo (claude-flow) runtime state and swarm stores
+.claude-flow/
 .swarm/
 .hive-mind/
 # Agentic QE runtime state and learned stores
